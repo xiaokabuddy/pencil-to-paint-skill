@@ -15,7 +15,7 @@
 **1. 把文件夹放到 Skill 目录**
 
 ```bash
-git clone https://github.com/kk-cafe/pencil-to-paint-skill.git
+git clone https://github.com/xiaokabuddy/pencil-to-paint-skill.git
 
 # Claude Code（所有项目都能用；只给一个项目用就放到那个项目的 .claude/skills/）
 mkdir -p ~/.claude/skills && cp -R pencil-to-paint-skill ~/.claude/skills/
