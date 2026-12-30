@@ -1,0 +1,7 @@
+interface:
+  display_name: "铅笔素描转厚涂颜料"
+  short_description: "把主题做成铅笔素描在重鼓上炸成厚涂颜料的卡点短视频"
+  brand_color: "#E0301E"
+  default_prompt: "用 $pencil-to-paint-skill 帮我做一条铅笔素描炸成彩色颜料的卡点视频，我还没想好主题。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: topic-only-stops-before-code
+expected_outcome: |
+  先列出主题、画幅、时长、配乐四样的默认取值请用户确认，不擅自往下做。

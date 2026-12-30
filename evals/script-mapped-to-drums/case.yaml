@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: script-mapped-to-drums
+expected_outcome: |
+  建好项目、听出鼓点，把脚本贴到鼓点上，指出锅盖炸了两次、首尾没有接上，给出改法和一张通过检查的分镜表，停下来等确认。

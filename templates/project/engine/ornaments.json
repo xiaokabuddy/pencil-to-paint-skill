@@ -1,0 +1,6 @@
+{
+  "fret": 0, "cloud": 1, "lotus": 2, "ruyi": 3, "scales": 4, "vine": 5, "waves": 6, "beads": 7,
+  "flame": 8, "brocade": 9, "leaf": 10, "cast": 11, "brick": 12, "wood": 13, "roof": 14, "panel": 15,
+  "window": 16, "weave": 17, "stone": 18, "bark": 19,
+  "label0": 24, "label1": 25, "label2": 26, "label3": 27, "label4": 28, "label5": 29, "label6": 30, "label7": 31
+}

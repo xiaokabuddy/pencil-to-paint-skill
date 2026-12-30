@@ -1,0 +1,16 @@
+{
+  "name": "pencil-to-paint-film",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "sample": "node tools/film.mjs sample",
+    "draft": "node tools/film.mjs draft",
+    "final": "node tools/film.mjs final"
+  },
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.2.0",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  }
+}
